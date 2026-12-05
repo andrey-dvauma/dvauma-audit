@@ -1875,6 +1875,19 @@ section{scroll-margin-top:96px}
 #audit .grid,#report .grid,#cases .grid{display:grid!important;grid-template-columns:repeat(3,1fr);gap:18px;align-items:stretch}
 #audit .card,#report .card,#cases .card{text-align:center;padding:26px 20px}
 @media(max-width:900px){#audit .grid,#report .grid,#cases .grid{grid-template-columns:1fr}}
+
+/* ===== КРУПНЫЙ ЖИРНЫЙ ЛОГОТИП ===== */
+.logo__audit{font-size:12.5px!important;letter-spacing:.40em!important;font-weight:800!important;line-height:1.1!important;color:var(--gold)!important;margin:0 0 5px 1px!important}
+.logo b{font-size:clamp(24px,2.2vw,30px)!important;font-weight:800!important;line-height:1!important;letter-spacing:.045em!important}
+.logo>span:last-child>span:last-child{font-size:11.5px!important;font-weight:700!important;letter-spacing:.18em!important;margin-top:5px!important}
+.header .logo__audit,.footer .logo__audit{color:var(--gold-soft)!important}
+.header .logo b,.footer .logo b{color:#fffaf0!important}
+.header .logo>span:last-child>span:last-child,.footer .logo>span:last-child>span:last-child{color:rgba(248,242,227,.78)!important}
+@media(max-width:700px){
+.logo__audit{font-size:10.5px!important;letter-spacing:.32em!important}
+.logo b{font-size:21px!important}
+.logo>span:last-child>span:last-child{font-size:10px!important;letter-spacing:.14em!important}
+}
 </style>
   <!-- Значки, PWA и расширенные мета -->
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
