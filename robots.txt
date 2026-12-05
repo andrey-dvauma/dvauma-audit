@@ -1,3 +1,11 @@
-﻿User-agent: *
+User-agent: *
 Allow: /
+Disallow: /*?sent=
+Disallow: /*?v=
+Disallow: /*?k=
+Disallow: /404.html
+
+# Яндекс
+Host: dvauma.ru
+
 Sitemap: https://audit.dvauma.ru/sitemap.xml
