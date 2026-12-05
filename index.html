@@ -1805,6 +1805,71 @@ section{scroll-margin-top:96px}
 
 /* ===== audit-first: старые разделы скрыты, услуги — внизу ===== */
 #brain,#can,#how,#prices,#faq{display:none!important}
+
+/* ===== ЛОГОТИП: АУДИТ НАД ДВА УМА ===== */
+.logo > span:last-child{display:flex;flex-direction:column;align-items:flex-start}
+.logo__audit{font-family:var(--serif);font-size:9px!important;letter-spacing:.46em!important;line-height:1;color:var(--gold)!important;margin:0 0 4px 1px!important;text-transform:uppercase}
+.header .logo__audit,.footer .logo__audit{color:var(--gold-soft)!important}
+
+/* ===== АУДИТ-АНИМАЦИЯ ===== */
+.audit-anim{padding:clamp(34px,5vw,70px) 0;background:linear-gradient(180deg,#15120c 0%,#1d1810 100%);position:relative;overflow:hidden}
+.audit-anim:before{content:"";position:absolute;inset:0;background:radial-gradient(600px 300px at 70% 30%,rgba(201,162,39,.13),transparent 70%);pointer-events:none}
+.audit-anim__panel{display:grid;grid-template-columns:.95fr 1.25fr;gap:clamp(24px,4vw,54px);align-items:center;position:relative;z-index:1}
+.audit-anim__copy{text-align:left;color:#f7edda}
+.audit-anim__copy h2{text-align:left;color:#f9f3e5;font-size:clamp(26px,3.4vw,44px)}
+.audit-anim__copy h2 em{color:var(--gold-soft)}
+.audit-anim__copy p{color:rgba(247,237,218,.72);font-size:15px;line-height:1.65;margin:14px 0 20px;max-width:440px}
+.scan-legend{display:flex;flex-wrap:wrap;gap:14px;margin:0 0 24px;font-size:12px;color:rgba(247,237,218,.72)}
+.scan-legend span{display:inline-flex;align-items:center;gap:7px}
+.dot{width:7px;height:7px;border-radius:50%;display:inline-block}
+.dot--ok{background:#7fbf8a}.dot--warn{background:#e7cb84}.dot--bad{background:#d77a5c}
+.scan-stage{position:relative;min-height:390px;border:1px solid rgba(231,203,132,.24);border-radius:26px;background:radial-gradient(circle at 50% 50%,rgba(201,162,39,.10),rgba(255,255,255,.015) 58%,rgba(0,0,0,.16));overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.35),inset 0 0 0 1px rgba(255,255,255,.03)}
+.scan-stage canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.scan-grid{position:absolute;inset:0;background-image:linear-gradient(rgba(231,203,132,.075) 1px,transparent 1px),linear-gradient(90deg,rgba(231,203,132,.075) 1px,transparent 1px);background-size:44px 44px;mask-image:radial-gradient(circle at 50% 50%,#000 30%,transparent 78%);-webkit-mask-image:radial-gradient(circle at 50% 50%,#000 30%,transparent 78%)}
+.scan-sweep{position:absolute;inset:-30%;background:conic-gradient(from 0deg,transparent 0deg,transparent 270deg,rgba(231,203,132,.18) 330deg,transparent 360deg);animation:scanRot 7s linear infinite;border-radius:50%;pointer-events:none}
+@keyframes scanRot{to{transform:rotate(360deg)}}
+.scan-core{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:150px;height:150px;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;background:radial-gradient(circle at 40% 35%,#f8e6b8,#d5ad57 70%);color:#1d1710;box-shadow:0 0 0 10px rgba(231,203,132,.09),0 0 0 28px rgba(231,203,132,.045),0 18px 40px rgba(0,0,0,.4);z-index:2}
+.scan-core small{font-size:9px;letter-spacing:.3em;text-transform:uppercase;opacity:.72}
+.scan-core b{font-family:var(--serif);font-size:22px;letter-spacing:.12em;line-height:1.25}
+.scan-core span{font-family:var(--serif);font-size:20px;line-height:1;margin-top:2px}
+.scan-node{position:absolute;z-index:3;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#f7edda;background:rgba(21,18,12,.72);border:1px solid rgba(231,203,132,.30);padding:7px 11px;border-radius:999px;backdrop-filter:blur(6px);animation:nodePulse 3.6s ease-in-out infinite}
+@keyframes nodePulse{0%,100%{box-shadow:0 0 0 0 rgba(231,203,132,.0)}50%{box-shadow:0 0 0 6px rgba(231,203,132,.07)}}
+.scan-flag{position:absolute;z-index:3;font-size:9px;letter-spacing:.14em;text-transform:uppercase;color:#f3c6b0;background:rgba(115,45,26,.35);border:1px solid rgba(215,122,92,.55);padding:4px 8px;border-radius:7px;animation:flagBlink 2.8s ease-in-out infinite}
+@keyframes flagBlink{0%,100%{opacity:.45}50%{opacity:1}}
+
+/* ===== ПРЕМИУМ-УСЛУГИ ===== */
+.premium-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;align-items:stretch;text-align:left}
+.premium{position:relative;display:flex;flex-direction:column;align-items:flex-start;background:linear-gradient(165deg,rgba(255,253,246,.96),rgba(248,238,215,.86));border:1px solid rgba(142,111,30,.24);border-radius:24px;padding:30px 26px 26px;box-shadow:0 18px 42px rgba(66,48,20,.10);transition:transform .25s ease,box-shadow .25s ease}
+.premium:hover{transform:translateY(-5px);box-shadow:0 26px 54px rgba(66,48,20,.16)}
+.premium--featured{background:linear-gradient(165deg,#211b12,#2b2215);border-color:rgba(231,203,132,.42);color:#f7edda}
+.premium__badge{position:absolute;right:18px;top:18px;font-size:9px;letter-spacing:.16em;text-transform:uppercase;color:#1d1710;background:linear-gradient(120deg,#f3d98e,#d5ad57);padding:5px 9px;border-radius:999px;font-weight:700}
+.premium__no{font-size:10px;letter-spacing:.32em;color:var(--bronze);margin-bottom:16px}
+.premium--featured .premium__no{color:var(--gold-soft)}
+.premium__ico{width:48px;height:48px;border-radius:14px;display:flex;align-items:center;justify-content:center;font-size:22px;color:var(--gold-deep);background:linear-gradient(150deg,#fff8e8,#f0dfb6);border:1px solid rgba(142,111,30,.22);margin-bottom:16px}
+.premium--featured .premium__ico{color:#1d1710;background:linear-gradient(140deg,#f8e6b8,#d5ad57);border-color:transparent}
+.premium h3{font-size:clamp(22px,2.2vw,30px);margin:0 0 8px;color:var(--ink)}
+.premium--featured h3{color:#fbf3e2}
+.premium p{font-size:13.5px;line-height:1.6;color:var(--muted);margin:0 0 16px;max-width:300px}
+.premium--featured p{color:rgba(247,237,218,.66)}
+.premium ul{list-style:none;padding:0;margin:0 0 22px;display:flex;flex-direction:column;gap:8px;font-size:12.5px;color:var(--ink-soft)}
+.premium--featured ul{color:rgba(247,237,218,.75)}
+.premium li{position:relative;padding-left:16px}
+.premium li:before{content:"✓";position:absolute;left:0;top:0;color:var(--gold-deep);font-weight:700}
+.premium--featured li:before{color:var(--gold-soft)}
+.premium__price{font-family:var(--serif);font-size:24px;color:var(--gold-deep);margin-top:auto;padding-top:14px;border-top:1px solid rgba(142,111,30,.18);width:100%;margin-bottom:14px}
+.premium--featured .premium__price{color:var(--gold-soft);border-top-color:rgba(231,203,132,.22)}
+.premium .btn{width:100%;justify-content:center}
+@media(max-width:900px){
+.audit-anim__panel{grid-template-columns:1fr;gap:26px}
+.audit-anim__copy{text-align:center}
+.audit-anim__copy h2{text-align:center}
+.audit-anim__copy p{margin-left:auto;margin-right:auto}
+.scan-legend{justify-content:center}
+.scan-stage{min-height:340px}
+.premium-grid{grid-template-columns:1fr;max-width:460px;margin:0 auto}
+.premium:hover{transform:none}
+}
+@media(max-width:560px){.scan-core{width:120px;height:120px}.scan-core b{font-size:18px}.scan-stage{min-height:310px}.premium{padding:24px 20px}}
 </style>
   <!-- Значки, PWA и расширенные мета -->
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
@@ -1944,7 +2009,7 @@ section{scroll-margin-top:96px}
   <div class="wrap header__in">
     <a href="#top" class="logo" aria-label="ДВА УМА">
       <span class="logo__mark"></span>
-      <span><b>ДВА УМА</b><span>человек и ИИ</span></span>
+      <span><span class="logo__audit">АУДИТ</span><b>ДВА УМА</b><span>человек и ИИ</span></span>
     </a>
 
     <nav class="nav" id="nav" aria-label="Разделы сайта">
@@ -1953,7 +2018,6 @@ section{scroll-margin-top:96px}
         <a href="#report">Пример отчёта</a>
         <a href="#cases">Кейсы</a>
         <a href="#services">Услуги</a>
-        <a href="/blog/">Блог</a>
         <a href="#contact">Контакты</a>
       </nav>
       <div class="lang-widget" id="langWidget">
@@ -2002,7 +2066,6 @@ section{scroll-margin-top:96px}
     <a href="#report">Пример отчёта</a>
     <a href="#cases">Кейсы</a>
     <a href="#services">Услуги</a>
-    <a href="/blog/">Блог</a>
     <a href="#contact">Контакты</a>
   </nav>
   <div class="mmenu__foot">
@@ -2030,6 +2093,34 @@ section{scroll-margin-top:96px}
       <div class="fact"><b>1 день</b><span>обычный срок аудита</span></div>
       <div class="fact"><b>10–15 страниц</b><span>отчёт с планом</span></div>
       <div class="fact"><b>удалённо</b><span>без офиса и встреч</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= АНИМАЦИЯ АУДИТА ================= -->
+<section class="audit-anim" id="scan">
+  <div class="wrap">
+    <div class="audit-anim__panel">
+      <div class="audit-anim__copy reveal">
+        <div class="eyebrow" style="color:#e7cb84">Живой аудит</div>
+        <h2>Смотрю, где <em>рвётся цепочка</em></h2>
+        <p>Сайт, Telegram, заявки, аналитика и безопасность — не по отдельности, а как одна система. Показываю слабое звено и что исправить первым.</p>
+        <div class="scan-legend"><span><i class="dot dot--ok"></i> работает</span><span><i class="dot dot--warn"></i> требует внимания</span><span><i class="dot dot--bad"></i> теряет клиентов</span></div>
+        <a class="btn btn--gold" href="#report">Как выглядит отчёт</a>
+      </div>
+      <div class="scan-stage" id="scanStage">
+        <canvas id="scanCanvas" aria-hidden="true"></canvas>
+        <div class="scan-grid"></div>
+        <div class="scan-sweep"></div>
+        <div class="scan-core"><small>проверка</small><b>АУДИТ</b><span id="scanScore">0</span></div>
+        <span class="scan-node" style="left:8%;top:20%">Сайт</span>
+        <span class="scan-node" style="right:6%;top:16%">Telegram</span>
+        <span class="scan-node" style="right:10%;bottom:18%">Заявки</span>
+        <span class="scan-node" style="left:7%;bottom:20%">Аналитика</span>
+        <span class="scan-node" style="left:47%;bottom:5%">Безопасность</span>
+        <span class="scan-flag" style="left:23%;top:9%">форма</span>
+        <span class="scan-flag" style="right:21%;bottom:7%">цели</span>
+      </div>
     </div>
   </div>
 </section>
@@ -2568,13 +2659,37 @@ section{scroll-margin-top:96px}
       <h2>Если нужен не аудит, <em>а внедрение</em></h2>
       <p class="lead">40 услуг: сайты, Telegram-боты, автоматизация, ИИ-ассистент. Это следующий шаг после аудита — не главный оффер.</p>
     </div>
-    <div class="grid reveal">
-      <div class="card"><h3><a href="/uslugi/sozdanie-saytov/">Создание сайтов</a></h3><p>Лендинг, визитка, каталог или магазин — от 9 900 ₽.</p></div>
-      <div class="card"><h3><a href="/uslugi/telegram-boty/">Telegram-боты</a></h3><p>Заявки, ответы, каталог и уведомления — от 7 900 ₽.</p></div>
-      <div class="card"><h3><a href="/uslugi/avtomatizaciya/">Автоматизация</a></h3><p>Скрипты, отчёты, парсеры и интеграции — от 3 900 ₽.</p></div>
-      <div class="card"><h3><a href="/uslugi/ii-assistent/">ИИ-ассистент</a></h3><p>Ассистент по вашей базе знаний — от 80 000 ₽.</p></div>
+    <div class="premium-grid reveal">
+      <article class="premium">
+        <div class="premium__no">01</div>
+        <div class="premium__ico">◈</div>
+        <h3>Сайты</h3>
+        <p>Лендинг, визитка, каталог или магазин. Структура, дизайн, тексты, адаптив.</p>
+        <ul><li>Лендинг под задачу</li><li>Мобильная версия</li><li>Форма заявки</li><li>Базовое SEO</li></ul>
+        <div class="premium__price">от 9 900 ₽</div>
+        <a class="btn btn--deep" href="#contact">Обсудить</a>
+      </article>
+      <article class="premium premium--featured">
+        <div class="premium__badge">после аудита</div>
+        <div class="premium__no">02</div>
+        <div class="premium__ico">✦</div>
+        <h3>Telegram-боты</h3>
+        <p>Заявки, ответы, каталог, оплата и уведомления — в одном месте.</p>
+        <ul><li>Приём заявок</li><li>Автоответы</li><li>Уведомления</li><li>Интеграции</li></ul>
+        <div class="premium__price">от 7 900 ₽</div>
+        <a class="btn btn--deep" href="#contact">Обсудить</a>
+      </article>
+      <article class="premium">
+        <div class="premium__no">03</div>
+        <div class="premium__ico">◇</div>
+        <h3>Автоматизация</h3>
+        <p>Убираю повторяющуюся ручную работу: отчёты, таблицы, парсеры, CRM.</p>
+        <ul><li>Отчёты и таблицы</li><li>Парсеры</li><li>Интеграции</li><li>Экономия времени</li></ul>
+        <div class="premium__price">от 3 900 ₽</div>
+        <a class="btn btn--deep" href="#contact">Обсудить</a>
+      </article>
     </div>
-    <p class="note" style="margin-top:22px">Все 40 услуг и цены — на страницах услуг. Сначала аудит, потом решение.</p>
+    <p class="note" style="margin-top:22px">40 услуг — внутри этих трёх направлений. Сначала аудит, потом решение.</p>
   </div>
 </section>
 
@@ -2720,16 +2835,15 @@ section{scroll-margin-top:96px}
   <div class="wrap">
     <a href="#top" class="logo" aria-label="ДВА УМА">
       <span class="logo__mark"></span>
-      <span><b>ДВА УМА</b><span>человек и ИИ</span></span>
+      <span><span class="logo__audit">АУДИТ</span><b>ДВА УМА</b><span>человек и ИИ</span></span>
     </a>
-    <a class="footer__phone" href="tel:+79162227717">8 916 222 77 17</a><a class="footer__cat" href="#prices">Услуги и цены</a>
-    <nav class="footer__nav" aria-label="Услуги и блог" style="display:flex;gap:14px;flex-wrap:wrap;justify-content:center;margin:14px auto 4px;max-width:760px;font-size:13px">
-      <a href="https://audit.dvauma.ru/">Цифровой аудит</a>
-<a href="/uslugi/sozdanie-saytov/">Создание сайтов</a>
-      <a href="/uslugi/telegram-boty/">Telegram-боты</a>
-      <a href="/uslugi/avtomatizaciya/">Автоматизация</a>
-      <a href="/uslugi/ii-assistent/">ИИ-ассистент</a>
-      <a href="/blog/">Блог</a>
+    <a class="footer__phone" href="tel:+79162227717">8 916 222 77 17</a><a class="footer__cat" href="#services">Услуги</a>
+    <nav class="footer__nav" aria-label="Разделы" style="display:flex;gap:16px;flex-wrap:wrap;justify-content:center;margin:14px auto 4px;max-width:760px;font-size:13px">
+      <a href="#audit">Аудит</a>
+      <a href="#report">Пример отчёта</a>
+      <a href="#cases">Кейсы</a>
+      <a href="#services">Услуги</a>
+      <a href="#contact">Контакты</a>
     </nav>
     <div class="socials">
       <a class="social social--max" href="https://max.ru/u/f9LHodD0cOJNoT2OFpgMOcGeZj06HTBYUvhBB8HILzFQ9vAUD7OlPcx-zoY" target="_blank" rel="noopener" aria-label="MAX"><span>MAX</span></a>
@@ -2741,7 +2855,7 @@ section{scroll-margin-top:96px}
         <svg viewBox="0 0 24 24"><path d="M21.9 4.3c.3-.2.6.1.5.4l-3.1 14.6c-.1.4-.5.6-.9.4l-4.2-3.1-2.1 2c-.2.2-.5.2-.7 0l.4-3.6 7.6-6.9c.2-.2 0-.4-.2-.3l-9.3 5.8-3.6-1.1c-.4-.1-.4-.7 0-.9L21.9 4.3Z"/></svg>
       </a>
       </div>
-    <small>© 2026 · ДВА УМА · dvauma.ru</small>
+    <small>© 2026 · АУДИТ · ДВА УМА · audit.dvauma.ru</small>
   </div>
 </footer>
 
@@ -3635,6 +3749,105 @@ document.querySelectorAll('.reveal').forEach((el, i) => {
     if (href.indexOf('tel:') === 0) goal('phone_click');
     else if (/t\.me|wa\.me|max\.ru|imo\.im/.test(href)) goal('messenger_click');
   }, true);
+})();
+</script>
+
+<script>
+(function () {
+  const canvas = document.getElementById('scanCanvas');
+  const stage = document.getElementById('scanStage');
+  const scoreEl = document.getElementById('scanScore');
+  if (!canvas || !stage) return;
+  const ctx = canvas.getContext('2d');
+  let W = 0, H = 0, DPR = 1, raf = null, start = 0;
+  const nodes = [
+    { x: 0.10, y: 0.24, c: '#7fbf8a' },
+    { x: 0.88, y: 0.20, c: '#e7cb84' },
+    { x: 0.86, y: 0.78, c: '#d77a5c' },
+    { x: 0.12, y: 0.76, c: '#e7cb84' },
+    { x: 0.50, y: 0.92, c: '#7fbf8a' }
+  ];
+  const reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  function resize() {
+    const r = stage.getBoundingClientRect();
+    W = Math.max(1, r.width); H = Math.max(1, r.height);
+    DPR = Math.min(2, window.devicePixelRatio || 1);
+    canvas.width = Math.round(W * DPR); canvas.height = Math.round(H * DPR);
+    ctx.setTransform(DPR, 0, 0, DPR, 0, 0);
+  }
+
+  function draw(t) {
+    if (!W || !H) return;
+    const cx = W / 2, cy = H / 2;
+    ctx.clearRect(0, 0, W, H);
+    const time = t * 0.001;
+
+    // radial halo
+    const g = ctx.createRadialGradient(cx, cy, 10, cx, cy, Math.min(W, H) * 0.52);
+    g.addColorStop(0, 'rgba(231,203,132,0.10)');
+    g.addColorStop(1, 'rgba(231,203,132,0)');
+    ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
+
+    // rotating scan line
+    const ang = time * 0.55;
+    ctx.save(); ctx.translate(cx, cy); ctx.rotate(ang);
+    const lg = ctx.createLinearGradient(0, 0, Math.min(W, H) * 0.52, 0);
+    lg.addColorStop(0, 'rgba(231,203,132,0.20)');
+    lg.addColorStop(1, 'rgba(231,203,132,0)');
+    ctx.strokeStyle = lg; ctx.lineWidth = 1;
+    ctx.beginPath(); ctx.moveTo(0, 0); ctx.lineTo(Math.min(W, H) * 0.52, 0); ctx.stroke();
+    ctx.restore();
+
+    // links
+    nodes.forEach((n, i) => {
+      const nx = n.x * W, ny = n.y * H;
+      ctx.beginPath(); ctx.moveTo(cx, cy); ctx.lineTo(nx, ny);
+      ctx.strokeStyle = 'rgba(231,203,132,0.17)'; ctx.lineWidth = 1; ctx.stroke();
+      const p = (time * 0.45 + i * 0.21) % 1;
+      const px = cx + (nx - cx) * p, py = cy + (ny - cy) * p;
+      ctx.beginPath(); ctx.arc(px, py, 2.1, 0, Math.PI * 2);
+      ctx.fillStyle = 'rgba(248,230,184,0.85)'; ctx.fill();
+      ctx.beginPath(); ctx.arc(nx, ny, 4.2, 0, Math.PI * 2);
+      ctx.fillStyle = n.c; ctx.globalAlpha = 0.9; ctx.fill(); ctx.globalAlpha = 1;
+      ctx.beginPath(); ctx.arc(nx, ny, 8 + Math.sin(time * 2 + i) * 2, 0, Math.PI * 2);
+      ctx.strokeStyle = n.c; ctx.globalAlpha = 0.20; ctx.lineWidth = 1; ctx.stroke(); ctx.globalAlpha = 1;
+    });
+
+    // orbit dots
+    for (let i = 0; i < 26; i++) {
+      const a = time * (0.08 + (i % 5) * 0.02) + i * 1.7;
+      const rr = Math.min(W, H) * (0.20 + (i % 7) * 0.035);
+      const x = cx + Math.cos(a) * rr, y = cy + Math.sin(a) * rr * 0.62;
+      ctx.beginPath(); ctx.arc(x, y, 1.2 + (i % 3) * 0.5, 0, Math.PI * 2);
+      ctx.fillStyle = 'rgba(231,203,132,' + (0.10 + (i % 4) * 0.05) + ')'; ctx.fill();
+    }
+
+    // center ring
+    ctx.beginPath(); ctx.arc(cx, cy, Math.min(W, H) * 0.19, 0, Math.PI * 2);
+    ctx.strokeStyle = 'rgba(231,203,132,0.35)'; ctx.lineWidth = 1; ctx.stroke();
+    ctx.beginPath(); ctx.arc(cx, cy, Math.min(W, H) * 0.26, time * 0.2, time * 0.2 + Math.PI * 1.35);
+    ctx.strokeStyle = 'rgba(231,203,132,0.16)'; ctx.lineWidth = 3; ctx.stroke();
+
+    // score
+    if (scoreEl) {
+      const p = Math.min(1, (t - start) / 1800);
+      const val = Math.round(40 * (1 - Math.pow(1 - p, 3)));
+      scoreEl.textContent = String(val);
+    }
+  }
+
+  function loop(t) {
+    if (!start) start = t;
+    draw(t);
+    if (!reduce) raf = requestAnimationFrame(loop);
+  }
+
+  resize();
+  if (window.ResizeObserver) new ResizeObserver(resize).observe(stage);
+  else window.addEventListener('resize', resize);
+  if (reduce) { start = performance.now() - 2000; draw(performance.now()); }
+  else raf = requestAnimationFrame(loop);
 })();
 </script>
 </body>
