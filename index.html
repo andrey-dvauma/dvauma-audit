@@ -1870,6 +1870,11 @@ section{scroll-margin-top:96px}
 .premium:hover{transform:none}
 }
 @media(max-width:560px){.scan-core{width:120px;height:120px}.scan-core b{font-size:18px}.scan-stage{min-height:310px}.premium{padding:24px 20px}}
+
+/* ===== три колонки для аудит-блоков ===== */
+#audit .grid,#report .grid,#cases .grid{grid-template-columns:repeat(3,1fr);gap:18px;align-items:stretch}
+#audit .card,#report .card,#cases .card{text-align:center;padding:26px 20px}
+@media(max-width:900px){#audit .grid,#report .grid,#cases .grid{grid-template-columns:1fr}}
 </style>
   <!-- Значки, PWA и расширенные мета -->
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
