@@ -1802,6 +1802,9 @@ section{scroll-margin-top:96px}
 #faq{background:#f8f4ea !important;border-top:1px solid var(--line-soft);border-bottom:1px solid var(--line-soft)}
 #faq .head::before{background:none !important}
 #faq .faq__item{background:#fffaf0}
+
+/* ===== audit-first: старые разделы скрыты, услуги — внизу ===== */
+#brain,#can,#how,#prices,#faq{display:none!important}
 </style>
   <!-- Значки, PWA и расширенные мета -->
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
@@ -1945,11 +1948,12 @@ section{scroll-margin-top:96px}
     </a>
 
     <nav class="nav" id="nav" aria-label="Разделы сайта">
-        <a href="https://audit.dvauma.ru/" style="font-weight:700">Цифровой аудит</a>
-        <a href="#can">Что умеем</a>
-        <a href="#how">Как работаем</a>
-        <a href="#prices">Услуги и цены</a>
-        <a href="#faq">Вопросы</a><a href="#reviews">Отзывы</a>
+        <a href="#top" style="font-weight:700">Цифровой аудит</a>
+        <a href="#audit">Что проверяем</a>
+        <a href="#report">Пример отчёта</a>
+        <a href="#cases">Кейсы</a>
+        <a href="#services">Услуги</a>
+        <a href="/blog/">Блог</a>
         <a href="#contact">Контакты</a>
       </nav>
       <div class="lang-widget" id="langWidget">
@@ -1993,12 +1997,12 @@ section{scroll-margin-top:96px}
   <button class="mmenu__close" id="mmenuClose" aria-label="Закрыть меню">✕</button>
   <div class="mmenu__label">Разделы сайта</div>
   <nav class="mmenu__inner" aria-label="Меню на телефоне">
-    <a href="https://audit.dvauma.ru/" style="font-weight:700">Цифровой аудит</a>
-    <a href="#can">Что умеем</a>
-    <a href="#how">Как работаем</a>
-    <a href="#prices">Услуги и цены</a>
+    <a href="#top" style="font-weight:700">Цифровой аудит</a>
+    <a href="#audit">Что проверяем</a>
+    <a href="#report">Пример отчёта</a>
+    <a href="#cases">Кейсы</a>
+    <a href="#services">Услуги</a>
     <a href="/blog/">Блог</a>
-    <a href="#reviews">Отзывы</a>
     <a href="#contact">Контакты</a>
   </nav>
   <div class="mmenu__foot">
@@ -2019,8 +2023,8 @@ section{scroll-margin-top:96px}
     <h1 style="font-size:clamp(32px,4.4vw,56px);line-height:1.1;white-space:normal">Цифровой аудит<br><em>покажу, где теряются клиенты</em></h1>
     <p class="hero__sub">Проверю сайт, Telegram, заявки, автоматизацию и безопасность. За один день — отчёт, созвон и понятный план: <b class="hero__oneline">что исправить в первую очередь.</b></p>
     <div class="hero__actions">
-      <a class="btn btn--deep" href="https://audit.dvauma.ru/">Заказать аудит</a>
-      <a class="btn btn--ghost" href="#prices">Услуги и цены</a><a class="btn btn--ghost" href="#contact">Связаться</a>
+      <a class="btn btn--deep" href="#contact">Заказать аудит</a>
+      <a class="btn btn--ghost" href="#report">Пример отчёта</a><a class="btn btn--ghost" href="#services">Услуги</a>
     </div>
     <div class="hero__facts">
       <div class="fact"><b>1 день</b><span>обычный срок аудита</span></div>
@@ -2043,7 +2047,7 @@ section{scroll-margin-top:96px}
       <div class="card"><h3>Telegram и автоматизация</h3><p>Оформление, закреп, бот, ответы и ручная рутина, которую можно убрать.</p></div>
       <div class="card"><h3>План действий</h3><p>Приоритеты: что исправить сначала, что потом и что можно не трогать.</p></div>
     </div>
-    <p style="margin-top:26px"><a class="btn btn--deep" href="https://audit.dvauma.ru/">Подробнее об аудите</a></p>
+    <p style="margin-top:26px"><a class="btn btn--deep" href="#report">Посмотреть пример отчёта</a></p>
   </div>
 </section>
 
@@ -2493,6 +2497,84 @@ section{scroll-margin-top:96px}
       <details class="faq__item"><summary>Как проходит оплата?</summary><p>50% предоплата, остальное — после сдачи. Для небольших задач возможна оплата по факту.</p></details>
       <details class="faq__item"><summary>Что входит в результат?</summary><p>Готовый сайт, бот или документ, инструкция по использованию и проверка работы. При необходимости помогу с размещением и запуском.</p></details>
     </div>
+  </div>
+</section>
+
+<!-- ================= ПРИМЕР ОТЧЁТА ================= -->
+<section class="sec" id="report">
+  <div class="wrap">
+    <div class="head reveal">
+      <div class="eyebrow">Пример отчёта</div>
+      <h2>Что вы получаете <em>на руки</em></h2>
+      <p class="lead">Не «список всего подряд», а приоритеты: что мешает заявкам, что исправить первым и что можно отложить.</p>
+    </div>
+    <div class="grid reveal">
+      <div class="card"><h3>Факты и скриншоты</h3><p>Показываю конкретные места: форму, кнопку, экран телефона, сообщение в Telegram, настройки аналитики.</p></div>
+      <div class="card"><h3>Приоритеты</h3><p>Высокий / средний / низкий: что даёт эффект быстрее, а что можно не трогать.</p></div>
+      <div class="card"><h3>План на 30 дней</h3><p>Пошаговый план: что поправить самостоятельно, где нужна помощь и сколько это примерно стоит.</p></div>
+    </div>
+    <div class="reveal" style="max-width:900px;margin:30px auto 0">
+      <table class="price-table">
+        <tr><th>Что нашли</th><th>Почему важно</th><th>Приоритет</th></tr>
+        <tr><td><b>Форма не отправляет заявку в Telegram</b></td><td>Клиент уходит и не понимает, дошло ли сообщение.</td><td><b>Высокий</b></td></tr>
+        <tr><td><b>Страница грузится 4+ секунды на телефоне</b></td><td>Часть людей уходит до того, как увидит услугу.</td><td><b>Средний</b></td></tr>
+        <tr><td><b>В Метрике нет цели «заявка»</b></td><td>Непонятно, откуда приходят клиенты и что работает.</td><td><b>Высокий</b></td></tr>
+      </table>
+      <p class="note">Это пример структуры отчёта, а не данные конкретного клиента. Реальные выводы зависят от вашего сайта.</p>
+    </div>
+    <p style="margin-top:24px"><a class="btn btn--deep" href="#contact">Получить аудит</a></p>
+  </div>
+</section>
+
+<!-- ================= КЕЙСЫ ================= -->
+<section class="sec sec--alt" id="cases">
+  <div class="wrap">
+    <div class="head reveal">
+      <div class="eyebrow">Примеры разборов</div>
+      <h2>Типовые ситуации <em>и что находим</em></h2>
+      <p class="lead">Три частых случая. Это примеры логики аудита, а не отзывы клиентов.</p>
+    </div>
+    <div class="grid reveal">
+      <div class="card"><h3>Сайт есть, заявок нет</h3><p><b>Нашли:</b> форма отправляется в никуда, нет подтверждения, на телефоне кнопка уезжает.<br><b>Что делаем:</b> чиним форму, добавляем уведомление и понятный следующий шаг.</p></div>
+      <div class="card"><h3>Telegram есть, но молчит</h3><p><b>Нашли:</b> канал без закрепа, бот не отвечает, заявки теряются в личке.<br><b>Что делаем:</b> собираем точки входа, ответы и уведомления в одну систему.</p></div>
+      <div class="card"><h3>Много ручной работы</h3><p><b>Нашли:</b> заявки вручную переносятся в таблицу, отчёты собираются часами.<br><b>Что делаем:</b> автоматизируем повторяющиеся шаги без лишних сервисов.</p></div>
+    </div>
+    <p class="note">Хотите настоящий кейс под свою ситуацию — начнём с аудита и покажем, что реально найти у вас.</p>
+  </div>
+</section>
+
+<!-- ================= ВОПРОСЫ ================= -->
+<section class="sec" id="faq-audit">
+  <div class="wrap">
+    <div class="head reveal">
+      <div class="eyebrow">Вопросы</div>
+      <h2>Частые вопросы <em>об аудите</em></h2>
+    </div>
+    <div class="faq reveal">
+      <details class="faq__item"><summary>Что входит в аудит?</summary><p>Сайт, заявки, Telegram, автоматизация, безопасность и базовые SEO-настройки. На выходе — отчёт, созвон и план действий.</p></details>
+      <details class="faq__item"><summary>Сколько стоит?</summary><p>Экспресс — 4 900 ₽, полный — 9 900 ₽. Стоимость аудита зачту во внедрение.</p></details>
+      <details class="faq__item"><summary>Сколько времени занимает?</summary><p>Обычно 1 рабочий день после получения доступов. Полный аудит — до 2 дней.</p></details>
+      <details class="faq__item"><summary>Вы гарантируете заявки?</summary><p>Нет. Аудит показывает причины и точки роста, но результат зависит от внедрения. Гарантий позиций и заявок не даём.</p></details>
+      <details class="faq__item"><summary>Можно заказать только аудит?</summary><p>Да. Дальше решаете сами: исправлять самостоятельно или заказать внедрение у нас.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- ================= УСЛУГИ ================= -->
+<section class="sec sec--alt" id="services">
+  <div class="wrap">
+    <div class="head reveal">
+      <div class="eyebrow">Внедрение</div>
+      <h2>Если нужен не аудит, <em>а внедрение</em></h2>
+      <p class="lead">40 услуг: сайты, Telegram-боты, автоматизация, ИИ-ассистент. Это следующий шаг после аудита — не главный оффер.</p>
+    </div>
+    <div class="grid reveal">
+      <div class="card"><h3><a href="/uslugi/sozdanie-saytov/">Создание сайтов</a></h3><p>Лендинг, визитка, каталог или магазин — от 9 900 ₽.</p></div>
+      <div class="card"><h3><a href="/uslugi/telegram-boty/">Telegram-боты</a></h3><p>Заявки, ответы, каталог и уведомления — от 7 900 ₽.</p></div>
+      <div class="card"><h3><a href="/uslugi/avtomatizaciya/">Автоматизация</a></h3><p>Скрипты, отчёты, парсеры и интеграции — от 3 900 ₽.</p></div>
+      <div class="card"><h3><a href="/uslugi/ii-assistent/">ИИ-ассистент</a></h3><p>Ассистент по вашей базе знаний — от 80 000 ₽.</p></div>
+    </div>
+    <p class="note" style="margin-top:22px">Все 40 услуг и цены — на страницах услуг. Сначала аудит, потом решение.</p>
   </div>
 </section>
 
