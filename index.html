@@ -1533,6 +1533,14 @@ section{scroll-margin-top:96px}
 .footer .logo__mark{position:absolute!important;left:calc(50% - 170px)!important;top:50%!important;transform:translateY(-50%)!important;margin:0!important}
 .footer .logo>span:last-child{display:flex!important;flex-direction:column!important;align-items:center!important;text-align:center!important}
 @media(max-width:700px){.footer .logo__mark{left:calc(50% - 145px)!important;width:48px!important;height:48px!important}}
+
+/* ===== ЕДИНЫЙ ФОН ПОД ТЕКСТОМ ===== */
+body{background:#f8f4ea!important}
+.sec:not(.sec--dark){background:#f8f4ea!important}
+.sec:not(.sec--dark) .head::before{display:none!important}
+.sec--alt{background:#f8f4ea!important;border-top:1px solid rgba(70,58,40,.10)!important;border-bottom:1px solid rgba(70,58,40,.10)!important}
+#about-audit,#reviews,#report,#cases,#faq-audit,#services{background:#f8f4ea!important}
+#about-audit .lead,#reviews .lead{color:var(--ink-soft)!important}
 </style>
   <!-- Значки, PWA и расширенные мета -->
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
